@@ -1,0 +1,8 @@
+ffmpeg/
+jobs/
+output/
+__pycache__/
+settings.json
+*.pyc
+.DS_Store
+Thumbs.db
